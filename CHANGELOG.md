@@ -2,6 +2,10 @@
 
 Versions follow [semantic versioning](https://semver.org/).
 
+## Unreleased
+
+- List the active patterns and reasons with --list-rules, including JSON output.
+
 ## 0.1.0 - 2026-12-26
 
 First release.
