@@ -2,6 +2,10 @@
 
 Versions follow [semantic versioning](https://semver.org/).
 
+## Unreleased
+
+- Warn about .netrc, .pgpass and .pypirc credential files.
+
 ## 0.1.0 - 2026-12-26
 
 First release.
